@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>AVVSJ Engineers Ltd. - Employee Starter Form</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+    :root {
+      --brand-orange: #f39c12;
+      --brand-dark: #2c3e50;
+      --text-dark: #34495e;
+      --text-light: #ffffff;
+      --border-color: #bdc3c7;
+      --background-light: #f8f9fa;
+      --background-white: #ffffff;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #e9ecef;
+      margin: 0;
+      padding: 0;
+      color: var(--text-dark);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page-container {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 20px auto;
+      padding: 15mm;
+      background: var(--background-white);
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      box-sizing: border-box;
+      position: relative;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 4px solid var(--brand-orange);
+      padding-bottom: 15px;
+      margin-bottom: 25px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo {
+      width: 70px;
+      height: auto;
+      margin-right: 20px;
+    }
+
+    .company-title h1 {
+      margin: 0;
+      font-size: 28px;
+      color: var(--brand-dark);
+      font-weight: 700;
+    }
+
+    .company-title p {
+      margin: 5px 0 0;
+      font-size: 16px;
+      color: var(--brand-dark);
+      font-weight: 500;
+    }
+
+    .form-title {
+      text-align: right;
+    }
+
+    .form-title h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--brand-orange);
+    }
+
+    .form-title p {
+      margin: 5px 0 0;
+      font-size: 12px;
+      color: var(--text-dark);
+    }
+
+    main form {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .form-section {
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 20px;
+      background-color: var(--background-light);
+    }
+
+    .form-section h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--brand-dark);
+      margin-top: 0;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--brand-orange);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .grid-col-1 { grid-column: span 2; }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      font-weight: 500;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="tel"],
+    .form-group input[type="date"],
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      font-size: 14px;
+      box-sizing: border-box;
+      background-color: var(--background-white);
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--brand-orange);
+      box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+    }
+
+    .radio-group, .checkbox-group { margin-top: 10px; }
+
+    .radio-option, .checkbox-option {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+      background-color: var(--background-white);
+      padding: 12px;
+      border-radius: 4px;
+      border: 1px solid var(--border-color);
+    }
+
+    .radio-option input, .checkbox-option input {
+      margin-right: 12px;
+      margin-top: 4px;
+    }
+
+    .radio-option label, .checkbox-option label {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .info-box {
+      background-color: #eaf2f8;
+      border-left: 4px solid var(--brand-dark);
+      padding: 15px;
+      margin-top: 15px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .info-box p { margin: 0; }
+
+    .signature-section {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      align-items: flex-end;
+    }
+
+    .signature-line {
+      border-bottom: 1px solid var(--text-dark);
+      height: 40px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 2px solid var(--border-color);
+      font-size: 12px;
+    }
+
+    footer p { margin: 5px 0; }
+    footer .branding-keywords {
+      font-weight: 700;
+      color: var(--brand-dark);
+      letter-spacing: 1px;
+    }
+
+    /* ---------- Top action buttons ---------- */
+    .actions-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin: 0 auto 12px;
+      width: 210mm;
+      box-sizing: border-box;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--brand-dark);
+      background: var(--brand-dark);
+      color: var(--text-light);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .btn:hover { filter: brightness(1.05); }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--brand-dark);
+    }
+
+    .hint {
+      width: 210mm;
+      margin: 0 auto;
+      color: #5a6b7b;
+      font-size: 12px;
+    }
+
+    @media print {
+      body { background-color: var(--background-white); }
+      .actions-bar, .hint { display: none !important; }
+      .page-container {
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        box-shadow: none;
+        padding: 5mm;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Buttons (NOT printed) -->
+  <div class="actions-bar">
+    <button class="btn btn-secondary" type="button" id="resetBtn">Reset</button>
+    <button class="btn" type="button" id="submitBtn">Submit & Print / Save as PDF</button>
+  </div>
+  <div class="hint">
+    Tip: In the print dialog choose “Destination: Save as PDF” (Chrome/Edge) or “Microsoft Print to PDF”.
+  </div>
+
+  <!-- Everything inside print-root is what will be printed -->
+  <div class="page-container" id="print-root">
+    <header>
+      <div class="logo-container">
+        <img
+          alt="AVVSJ Engineers Ltd. Logo"
+          class="logo"
+          src="https://static-us-img.skywork.ai/prod/analysis/2025-12-19/4934700524305598737/2001991290891661312_5f8274d8f4ebf60be72d82ec4d31cff5.png"
+        />
+        <div class="company-title">
+          <h1>AVVSJ Engineers Ltd.</h1>
+          <p>Where Expertise Meets Innovation</p>
+        </div>
+      </div>
+
+      <div class="form-title">
+        <h2>Employee Starter Form</h2>
+        <p>
+          Date:
+          <input
+            id="form-date"
+            name="form_date"
+            style="border: none; border-bottom: 1px solid var(--text-dark); width: 120px; font-size: 12px; background: transparent;"
+            type="date"
+          />
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <form id="starter-form" action="#" method="post" novalidate>
+        <!-- Section 1 -->
+        <section class="form-section">
+          <h3>Section 1: Personal Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="title">Title</label>
+              <select id="title" name="title" required>
+                <option disabled selected value="">Select Title</option>
+                <option value="Mr">Mr</option>
+                <option value="Mrs">Mrs</option>
+                <option value="Ms">Ms</option>
+                <option value="Miss">Miss</option>
+                <option value="Dr">Dr</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="full-name">Full Legal Name</label>
+              <input id="full-name" name="full_name" required type="text" />
+            </div>
+
+            <div class="form-group grid-col-1">
+              <label for="address-line-1">Address Line 1</label>
+              <input id="address-line-1" name="address_line_1" required type="text" />
+            </div>
+
+            <div class="form-group grid-col-1">
+              <label for="address-line-2">Address Line 2</label>
+              <input id="address-line-2" name="address_line_2" type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="city">Town/City</label>
+              <input id="city" name="city" required type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="postcode">Postcode</label>
+              <input id="postcode" name="postcode" required type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Mobile Number</label>
+              <input id="phone" name="phone" required type="tel" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Personal Email Address</label>
+              <input id="email" name="email" required type="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth</label>
+              <input id="dob" name="dob" required type="date" />
+            </div>
+
+            <div class="form-group">
+              <label for="ni-number">National Insurance (NI) Number</label>
+              <input id="ni-number" name="ni_number" placeholder="e.g., QQ 12 34 56 C" required type="text" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="form-section">
+          <h3>Section 2: Right to Work in the UK</h3>
+          <p>
+            Under the Immigration, Asylum and Nationality Act 2006, we are required to verify your eligibility to work in the UK
+            before your employment begins. Please bring original documents (e.g., UK Passport, Biometric Residence Permit) on your first day.
+          </p>
+
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input id="right-to-work-confirm" name="right_to_work_confirm" required type="checkbox" value="confirmed" />
+              <label for="right-to-work-confirm">
+                I confirm that I have the legal right to work in the UK and will provide original documentation for verification.
+              </label>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <p><strong>For Office Use Only: Document Verification</strong></p>
+
+            <div class="form-grid" style="margin-top: 15px;">
+              <div class="form-group">
+                <label for="rtw_doc_type">Document Type Seen</label>
+                <select id="rtw_doc_type" name="rtw_doc_type">
+                  <option disabled selected value="">Select Document Type</option>
+                  <option value="UK Passport">UK Passport</option>
+                  <option value="Non-UK Passport">Non-UK Passport</option>
+                  <option value="Biometric Residence Permit">Biometric Residence Permit</option>
+                  <option value="Birth Certificate">UK Birth Certificate</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="rtw_doc_number">Document Number</label>
+                <input id="rtw_doc_number" name="rtw_doc_number" type="text" />
+              </div>
+
+              <div class="form-group">
+                <label for="rtw_doc_expiry">Document Expiry Date</label>
+                <input id="rtw_doc_expiry" name="rtw_doc_expiry" type="date" />
+              </div>
+
+              <div class="form-group">
+                <label for="rtw_verifier">Verified By (Name)</label>
+                <input id="rtw_verifier" name="rtw_verifier" type="text" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="form-section">
+          <h3>Section 3: HMRC Starter Checklist (For Tax Purposes)</h3>
+          <p>Please select the statement that applies to you to ensure you are on the correct tax code. Choose only one.</p>
+
+          <div class="radio-group">
+            <div class="radio-option">
+              <input id="statement-a" name="hmrc_statement" required type="radio" value="A" />
+              <label for="statement-a">
+                <strong>Statement A:</strong>
+                This is my first job since last 6 April and I have not been receiving taxable Jobseeker's Allowance,
+                Employment and Support Allowance, taxable Incapacity Benefit, State Pension or Occupational Pension.
+              </label>
+            </div>
+
+            <div class="radio-option">
+              <input id="statement-b" name="hmrc_statement" type="radio" value="B" />
+              <label for="statement-b">
+                <strong>Statement B:</strong>
+                This is now my only job, but since last 6 April I have had another job, or have received taxable Jobseeker's Allowance,
+                Employment and Support Allowance or taxable Incapacity Benefit. I do not receive a State or Occupational Pension.
+              </label>
+            </div>
+
+            <div class="radio-option">
+              <input id="statement-c" name="hmrc_statement" type="radio" value="C" />
+              <label for="statement-c">
+                <strong>Statement C:</strong>
+                As well as my new job, I have another job or receive a State or Occupational Pension.
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="form-section">
+          <h3>Section 4: Student &amp; Postgraduate Loan Repayments</h3>
+          <p>Do you have a Student Loan or Postgraduate Loan which is not fully repaid?</p>
+
+          <div class="radio-group">
+            <div class="radio-option">
+              <input id="loan-yes" name="student_loan_status" type="radio" value="yes" />
+              <label for="loan-yes"><strong>Yes</strong> - If yes, please tick all loan types that apply to you below.</label>
+            </div>
+
+            <div class="radio-option">
+              <input id="loan-no" name="student_loan_status" type="radio" value="no" checked />
+              <label for="loan-no"><strong>No</strong> - If no, please proceed to the next section.</label>
+            </div>
+          </div>
+
+          <p style="margin-top: 15px;">If you answered 'Yes', which of the following student loan plans apply to you?</p>
+
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input id="plan1" name="loan_plan[]" type="checkbox" value="plan1" />
+              <label for="plan1"><strong>Plan 1:</strong> Your course was in England or Wales and started before 1 Sept 2012, OR your course was in Scotland or Northern Ireland.</label>
+            </div>
+
+            <div class="checkbox-option">
+              <input id="plan2" name="loan_plan[]" type="checkbox" value="plan2" />
+              <label for="plan2"><strong>Plan 2:</strong> Your course was in England or Wales and started on or after 1 Sept 2012.</label>
+            </div>
+
+            <div class="checkbox-option">
+              <input id="plan4" name="loan_plan[]" type="checkbox" value="plan4" />
+              <label for="plan4"><strong>Plan 4:</strong> You have a Scottish Student Loan.</label>
+            </div>
+
+            <div class="checkbox-option">
+              <input id="postgrad" name="loan_plan[]" type="checkbox" value="postgrad" />
+              <label for="postgrad"><strong>Postgraduate Loan:</strong> You have a Postgraduate Master's or Doctoral Loan from England or Wales.</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section class="form-section">
+          <h3>Section 5: Bank Details (For Salary Payment)</h3>
+          <div class="form-grid">
+            <div class="form-group grid-col-1">
+              <label for="bank-name">Bank / Building Society Name</label>
+              <input id="bank-name" name="bank_name" required type="text" />
+            </div>
+
+            <div class="form-group grid-col-1">
+              <label for="account-holder">Name of Account Holder</label>
+              <input id="account-holder" name="account_holder" required type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="sort-code">Sort Code</label>
+              <input id="sort-code" name="sort_code" pattern="\d{2}-\d{2}-\d{2}" placeholder="e.g., 12-34-56" required type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="account-number">Account Number</label>
+              <input id="account-number" name="account_number" pattern="\d{8}" placeholder="e.g., 12345678" required type="text" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 6 -->
+        <section class="form-section">
+          <h3>Section 6: Emergency Contact Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="emergency-name">Full Name</label>
+              <input id="emergency-name" name="emergency_name" required type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="emergency-relationship">Relationship to You</label>
+              <input id="emergency-relationship" name="emergency_relationship" required type="text" />
+            </div>
+
+            <div class="form-group grid-col-1">
+              <label for="emergency-phone">Contact Telephone Number</label>
+              <input id="emergency-phone" name="emergency_phone" required type="tel" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 7 -->
+        <section class="form-section">
+          <h3>Section 7: Data Protection (GDPR) Consent &amp; Declaration</h3>
+
+          <p>
+            In accordance with UK data protection law, including the General Data Protection Regulation (GDPR),
+            AVVSJ Engineers Ltd. collects and processes the personal data you have provided in this form for employment-related purposes.
+            This includes, but is not limited to, payroll administration, contract management, compliance with legal obligations
+            (such as 'Right to Work' checks and HMRC reporting), and emergency contact procedures.
+          </p>
+
+          <p>
+            Your data will be stored securely and will only be accessible to authorised personnel (e.g., HR, Payroll, and your line manager).
+            It will not be shared with third parties without your explicit consent, unless required by law. For more information, please refer to the company's Employee Privacy Notice.
+          </p>
+
+          <div class="checkbox-group">
+            <div class="checkbox-option">
+              <input id="gdpr-consent" name="gdpr_consent" required type="checkbox" value="agreed" />
+              <label for="gdpr-consent">
+                I confirm that I have read and understood the above statement. I consent to AVVSJ Engineers Ltd. processing my personal data for the purposes of my employment.
+              </label>
+            </div>
+          </div>
+
+          <h4 style="margin-top: 25px; margin-bottom: 10px; color: var(--brand-dark);">Employee Declaration</h4>
+
+          <p>
+            I declare that the information I have provided on this form is, to the best of my knowledge, true and complete.
+            I understand that providing false information may result in the withdrawal of any offer of employment or dismissal if employment has commenced.
+          </p>
+
+          <div class="signature-section">
+            <div class="form-group">
+              <label for="signature">Signature (or type full name for digital submission)</label>
+              <input class="signature-line" id="signature" name="signature" style="background: transparent; border-top: none; border-left: none; border-right: none; border-radius: 0; padding-left: 0; padding-right: 0;" type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="signature-date">Date</label>
+              <input id="signature-date" name="signature_date" required type="date" />
+            </div>
+          </div>
+        </section>
+      </form>
+    </main>
+
+    <footer>
+      <p class="branding-keywords">Precision | Efficiency | Compliance | Quality | Innovation</p>
+      <p>AVVSJ Engineers Ltd. | Registered in England and Wales</p>
+      <p>Thank you for joining our team. We are committed to building a future of excellence together.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Reset button
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      const form = document.getElementById('starter-form');
+      form.reset();
+      // Keep default radio "No" checked after reset
+      document.getElementById('loan-no').checked = true;
+    });
+
+    // Submit & Print button (NO real form submit; we print via hidden iframe)
+    document.getElementById('submitBtn').addEventListener('click', () => {
+      const form = document.getElementById('starter-form');
+
+      // 1) Validate required + pattern fields
+      if (!form.reportValidity()) return;
+
+      // 2) Clone printable area
+      const printableRoot = document.getElementById('print-root');
+      const clone = printableRoot.cloneNode(true);
+
+      // 3) Convert all form controls to plain text (so PDF looks clean)
+      const controls = clone.querySelectorAll('input, select, textarea');
+      controls.forEach(el => {
+        const tag = el.tagName.toLowerCase();
+        const type = (el.getAttribute('type') || '').toLowerCase();
+
+        // Checkboxes => ☑ / ☐
+        if (type === 'checkbox') {
+          const span = document.createElement('span');
+          span.textContent = el.checked ? '☑' : '☐';
+          span.style.fontWeight = '700';
+          span.style.marginRight = '8px';
+          el.replaceWith(span);
+          return;
+        }
+
+        // Radios => ◉ / ○
+        if (type === 'radio') {
+          const span = document.createElement('span');
+          span.textContent = el.checked ? '◉' : '○';
+          span.style.fontWeight = '700';
+          span.style.marginRight = '8px';
+          el.replaceWith(span);
+          return;
+        }
+
+        // Selects => selected option text
+        if (tag === 'select') {
+          const div = document.createElement('div');
+          div.textContent = el.options[el.selectedIndex]?.text || '';
+          div.style.padding = '10px';
+          div.style.border = '1px solid var(--border-color)';
+          div.style.borderRadius = '4px';
+          div.style.background = '#fff';
+          div.style.fontSize = '14px';
+          el.replaceWith(div);
+          return;
+        }
+
+        // Inputs/textareas => value
+        const div = document.createElement('div');
+        div.textContent = el.value || '';
+        div.style.padding = '10px';
+        div.style.border = '1px solid var(--border-color)';
+        div.style.borderRadius = '4px';
+        div.style.background = '#fff';
+        div.style.fontSize = '14px';
+
+        // Signature line styling
+        if (el.id === 'signature') {
+          div.style.border = 'none';
+          div.style.borderBottom = '1px solid var(--text-dark)';
+          div.style.borderRadius = '0';
+          div.style.paddingLeft = '0';
+          div.style.paddingRight = '0';
+          div.style.background = 'transparent';
+          div.style.minHeight = '30px';
+        }
+
+        // Header date styling
+        if (el.id === 'form-date') {
+          div.style.border = 'none';
+          div.style.borderBottom = '1px solid var(--text-dark)';
+          div.style.borderRadius = '0';
+          div.style.padding = '0';
+          div.style.background = 'transparent';
+          div.style.display = 'inline-block';
+          div.style.minWidth = '120px';
+          div.style.fontSize = '12px';
+        }
+
+        el.replaceWith(div);
+      });
+
+      // 4) Collect styles so printed output matches
+      const styles = Array.from(document.querySelectorAll('style, link[rel="stylesheet"]'))
+        .map(node => node.outerHTML)
+        .join('\n');
+
+      // 5) Create hidden iframe (avoids popup blockers)
+      const iframe = document.createElement('iframe');
+      iframe.style.position = 'fixed';
+      iframe.style.right = '0';
+      iframe.style.bottom = '0';
+      iframe.style.width = '0';
+      iframe.style.height = '0';
+      iframe.style.border = '0';
+      document.body.appendChild(iframe);
+
+      const doc = iframe.contentWindow.document;
+      doc.open();
+      doc.write(`
+        <!doctype html>
+        <html lang="en-GB">
+          <head>
+            <meta charset="utf-8" />
+            <meta name="viewport" content="width=device-width,initial-scale=1" />
+            <title>Employee Starter Form - Print</title>
+            ${styles}
+            <style>
+              /* Ensure no actions/hints in print iframe */
+              .actions-bar, .hint { display: none !important; }
+            </style>
+          </head>
+          <body>
+            <div class="page-container">
+              ${clone.innerHTML}
+            </div>
+          </body>
+        </html>
+      `);
+      doc.close();
+
+      // 6) Print when iframe finishes loading
+      iframe.onload = () => {
+        iframe.contentWindow.focus();
+        iframe.contentWindow.print();
+
+        // Cleanup after print dialog starts
+        setTimeout(() => {
+          if (iframe && iframe.parentNode) iframe.parentNode.removeChild(iframe);
+        }, 1000);
+      };
+    });
+  </script>
+</body>
+</html>
