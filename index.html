@@ -31,8 +31,8 @@
     .page-container {
       width: 210mm;
       min-height: 297mm;
-      margin: 20px auto;
-      padding: 15mm;
+      margin: 18px auto;
+      padding: 14mm;
       background: var(--background-white);
       box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
       box-sizing: border-box;
@@ -44,92 +44,71 @@
       justify-content: space-between;
       align-items: center;
       border-bottom: 4px solid var(--brand-orange);
-      padding-bottom: 15px;
-      margin-bottom: 25px;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
     }
 
-    .logo-container {
-      display: flex;
-      align-items: center;
-    }
-
-    .logo {
-      width: 70px;
-      height: auto;
-      margin-right: 20px;
-    }
+    .logo-container { display: flex; align-items: center; }
+    .logo { width: 62px; height: auto; margin-right: 16px; }
 
     .company-title h1 {
       margin: 0;
-      font-size: 28px;
+      font-size: 26px;
       color: var(--brand-dark);
       font-weight: 700;
     }
 
     .company-title p {
-      margin: 5px 0 0;
-      font-size: 16px;
+      margin: 3px 0 0;
+      font-size: 14px;
       color: var(--brand-dark);
       font-weight: 500;
     }
 
-    .form-title {
-      text-align: right;
-    }
-
+    .form-title { text-align: right; }
     .form-title h2 {
       margin: 0;
-      font-size: 22px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--brand-orange);
     }
-
-    .form-title p {
-      margin: 5px 0 0;
-      font-size: 12px;
-      color: var(--text-dark);
-    }
+    .form-title p { margin: 3px 0 0; font-size: 11px; color: var(--text-dark); }
 
     main form {
       display: flex;
       flex-direction: column;
-      gap: 25px;
+      gap: 16px;
     }
 
     .form-section {
       border: 1px solid var(--border-color);
-      border-radius: 8px;
-      padding: 20px;
+      border-radius: 7px;
+      padding: 14px;
       background-color: var(--background-light);
     }
 
     .form-section h3 {
-      font-size: 18px;
+      font-size: 15px;
       font-weight: 700;
       color: var(--brand-dark);
-      margin-top: 0;
-      margin-bottom: 20px;
-      padding-bottom: 10px;
+      margin: 0 0 10px 0;
+      padding-bottom: 7px;
       border-bottom: 2px solid var(--brand-orange);
     }
 
     .form-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
+      gap: 14px;
     }
 
     .grid-col-1 { grid-column: span 2; }
 
-    .form-group {
-      display: flex;
-      flex-direction: column;
-    }
-
+    .form-group { display: flex; flex-direction: column; }
     .form-group label {
       font-weight: 500;
-      margin-bottom: 8px;
-      font-size: 14px;
+      margin-bottom: 5px;
+      font-size: 12.5px;
     }
 
     .form-group input[type="text"],
@@ -139,10 +118,10 @@
     .form-group select,
     .form-group textarea {
       width: 100%;
-      padding: 10px;
+      padding: 8px 9px;
       border: 1px solid var(--border-color);
       border-radius: 4px;
-      font-size: 14px;
+      font-size: 13px;
       box-sizing: border-box;
       background-color: var(--background-white);
     }
@@ -152,65 +131,63 @@
     .form-group select:focus {
       outline: none;
       border-color: var(--brand-orange);
-      box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+      box-shadow: 0 0 5px rgba(243, 156, 18, 0.35);
     }
 
-    .radio-group, .checkbox-group { margin-top: 10px; }
+    p { margin: 6px 0; line-height: 1.32; }
+
+    .radio-group, .checkbox-group { margin-top: 8px; }
 
     .radio-option, .checkbox-option {
       display: flex;
       align-items: flex-start;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       background-color: var(--background-white);
-      padding: 12px;
+      padding: 8px 10px;
       border-radius: 4px;
       border: 1px solid var(--border-color);
     }
 
     .radio-option input, .checkbox-option input {
-      margin-right: 12px;
-      margin-top: 4px;
+      margin-right: 10px;
+      margin-top: 3px;
     }
 
     .radio-option label, .checkbox-option label {
       font-weight: 400;
-      font-size: 14px;
-      line-height: 1.5;
+      font-size: 13px;
+      line-height: 1.28;
     }
 
     .info-box {
       background-color: #eaf2f8;
       border-left: 4px solid var(--brand-dark);
-      padding: 15px;
-      margin-top: 15px;
-      font-size: 13px;
-      line-height: 1.6;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      line-height: 1.35;
     }
 
     .info-box p { margin: 0; }
 
     .signature-section {
-      margin-top: 30px;
+      margin-top: 14px;
       display: grid;
       grid-template-columns: 2fr 1fr;
-      gap: 20px;
+      gap: 14px;
       align-items: flex-end;
     }
 
-    .signature-line {
-      border-bottom: 1px solid var(--text-dark);
-      height: 40px;
-    }
+    .signature-line { border-bottom: 1px solid var(--text-dark); height: 32px; }
 
     footer {
       text-align: center;
-      margin-top: 30px;
-      padding-top: 15px;
+      margin-top: 18px;
+      padding-top: 10px;
       border-top: 2px solid var(--border-color);
-      font-size: 12px;
+      font-size: 11px;
     }
-
-    footer p { margin: 5px 0; }
+    footer p { margin: 4px 0; }
     footer .branding-keywords {
       font-weight: 700;
       color: var(--brand-dark);
@@ -222,7 +199,7 @@
       display: flex;
       justify-content: flex-end;
       gap: 10px;
-      margin: 0 auto 12px;
+      margin: 10px auto 8px;
       width: 210mm;
       box-sizing: border-box;
     }
@@ -232,11 +209,11 @@
       border: 1px solid var(--brand-dark);
       background: var(--brand-dark);
       color: var(--text-light);
-      padding: 10px 14px;
+      padding: 9px 12px;
       border-radius: 8px;
       font-weight: 700;
       cursor: pointer;
-      font-size: 14px;
+      font-size: 13px;
     }
 
     .btn:hover { filter: brightness(1.05); }
@@ -248,45 +225,143 @@
 
     .hint {
       width: 210mm;
-      margin: 0 auto;
+      margin: 0 auto 10px;
       color: #5a6b7b;
       font-size: 12px;
     }
 
+    /* ---------------- PRINT RULES (base) ---------------- */
     @media print {
+      @page { size: A4; margin: 10mm; }
       body { background-color: var(--background-white); }
+
       .actions-bar, .hint { display: none !important; }
+
+      /* ✅ FIX: do NOT hide header/footer in print */
+      header, footer { display: block !important; }
+
       .page-container {
-        width: 100%;
-        min-height: 0;
-        margin: 0;
-        box-shadow: none;
-        padding: 5mm;
+        width: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
       }
+
+      section.form-section,
+      .radio-option,
+      .checkbox-option,
+      .info-box,
+      .signature-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .form-section h3, .form-section h4 {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .page-break-before {
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .page-number {
+        position: absolute;
+        left: 0;
+        font-size: 10px;
+        color: #333;
+        line-height: 1;
+        pointer-events: none;
+        user-select: none;
+      }
+    }
+
+    /* =========================
+       CHROME: EXTRA COMPRESSION (aim 2 pages)
+       ========================= */
+    @media print {
+      @page { size: A4; margin: 7mm; } /* IMPORTANT: JS uses 7mm */
+
+      body { font-size: 11.5px; line-height: 1.18; }
+      main form { gap: 10px !important; }
+
+      .form-section { padding: 9px !important; border-radius: 6px !important; }
+
+      .form-section h3 {
+        font-size: 13.5px !important;
+        margin: 0 0 7px 0 !important;
+        padding-bottom: 5px !important;
+      }
+
+      .form-grid { gap: 9px !important; }
+
+      .form-group label { font-size: 11px !important; margin-bottom: 3px !important; }
+
+      .form-group input[type="text"],
+      .form-group input[type="email"],
+      .form-group input[type="tel"],
+      .form-group input[type="date"],
+      .form-group select,
+      .form-group textarea {
+        padding: 5px 6px !important;
+        font-size: 11.5px !important;
+      }
+
+      p { margin: 5px 0 !important; }
+
+      .radio-option, .checkbox-option { padding: 5px 7px !important; margin-bottom: 5px !important; }
+      .radio-option label, .checkbox-option label { font-size: 11.5px !important; line-height: 1.18 !important; }
+      .radio-option input, .checkbox-option input { margin-right: 7px !important; margin-top: 2px !important; }
+
+      .info-box {
+        padding: 7px 8px !important;
+        font-size: 11px !important;
+        line-height: 1.2 !important;
+        margin-top: 8px !important;
+      }
+
+      .signature-section { margin-top: 10px !important; gap: 8px !important; }
+      .signature-line { height: 24px !important; }
+
+      #loan-plans { column-count: 2; column-gap: 8mm; }
+
+      #loan-plans .checkbox-option {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        -webkit-column-break-inside: avoid;
+        display: inline-block;
+        width: 100%;
+      }
+
+      /* Keep header/footer compact in print */
+      header { margin-bottom: 10px !important; padding-bottom: 8px !important; }
+      footer { margin-top: 10px !important; padding-top: 8px !important; }
+      .company-title h1 { font-size: 22px !important; }
+      .company-title p { font-size: 12px !important; }
+      .logo { width: 52px !important; margin-right: 12px !important; }
+      .form-title h2 { font-size: 16px !important; }
+      .form-title p { font-size: 10.5px !important; }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- Buttons (NOT printed) -->
   <div class="actions-bar">
     <button class="btn btn-secondary" type="button" id="resetBtn">Reset</button>
-    <button class="btn" type="button" id="submitBtn">Submit & Print / Save as PDF</button>
+    <button class="btn" type="button" id="submitBtn">Print / Save as PDF</button>
   </div>
   <div class="hint">
-    Tip: In the print dialog choose “Destination: Save as PDF” (Chrome/Edge) or “Microsoft Print to PDF”.
+    Tip: In Chrome print dialog, set Scale = 100% (Default) and disable “Headers and footers”.
   </div>
 
-  <!-- Everything inside print-root is what will be printed -->
   <div class="page-container" id="print-root">
     <header>
       <div class="logo-container">
-        <img
-          alt="AVVSJ Engineers Ltd. Logo"
-          class="logo"
-          src="logo.jpg"
-        />
+        <!-- NOTE: Make sure logo.jpg exists next to this html file -->
+        <img alt="AVVSJ Engineers Ltd. Logo" class="logo" src="logo.jpg" />
         <div class="company-title">
           <h1>AVVSJ Engineers Ltd.</h1>
           <p>Where Expertise Meets Innovation</p>
@@ -308,14 +383,15 @@
     </header>
 
     <main>
-      <form id="starter-form" action="#" method="post" novalidate>
+      <form id="starter-form" action="#" method="post">
+        <!-- (Same sections as before, unchanged) -->
         <!-- Section 1 -->
         <section class="form-section">
           <h3>Section 1: Personal Details</h3>
           <div class="form-grid">
             <div class="form-group">
               <label for="title">Title</label>
-              <select id="title" name="title" required>
+              <select id="title" name="title">
                 <option disabled selected value="">Select Title</option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
@@ -327,13 +403,29 @@
             </div>
 
             <div class="form-group">
-              <label for="full-name">Full Legal Name</label>
-              <input id="full-name" name="full_name" required type="text" />
+              <label for="gender">Gender (optional)</label>
+              <select id="gender" name="gender">
+                <option value="" selected>Prefer not to say</option>
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Non-binary">Non-binary</option>
+                <option value="Another gender identity">Another gender identity</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="first-name">First Name</label>
+              <input id="first-name" name="first_name" type="text" />
+            </div>
+
+            <div class="form-group">
+              <label for="last-name">Last Name</label>
+              <input id="last-name" name="last_name" type="text" />
             </div>
 
             <div class="form-group grid-col-1">
               <label for="address-line-1">Address Line 1</label>
-              <input id="address-line-1" name="address_line_1" required type="text" />
+              <input id="address-line-1" name="address_line_1" type="text" />
             </div>
 
             <div class="form-group grid-col-1">
@@ -343,32 +435,32 @@
 
             <div class="form-group">
               <label for="city">Town/City</label>
-              <input id="city" name="city" required type="text" />
+              <input id="city" name="city" type="text" />
             </div>
 
             <div class="form-group">
               <label for="postcode">Postcode</label>
-              <input id="postcode" name="postcode" required type="text" />
+              <input id="postcode" name="postcode" type="text" />
             </div>
 
             <div class="form-group">
               <label for="phone">Mobile Number</label>
-              <input id="phone" name="phone" required type="tel" />
+              <input id="phone" name="phone" type="tel" />
             </div>
 
             <div class="form-group">
               <label for="email">Personal Email Address</label>
-              <input id="email" name="email" required type="email" />
+              <input id="email" name="email" type="email" />
             </div>
 
             <div class="form-group">
               <label for="dob">Date of Birth</label>
-              <input id="dob" name="dob" required type="date" />
+              <input id="dob" name="dob" type="date" />
             </div>
 
             <div class="form-group">
               <label for="ni-number">National Insurance (NI) Number</label>
-              <input id="ni-number" name="ni_number" placeholder="e.g., QQ 12 34 56 C" required type="text" />
+              <input id="ni-number" name="ni_number" placeholder="e.g., QQ 12 34 56 C" type="text" />
             </div>
           </div>
         </section>
@@ -383,17 +475,16 @@
 
           <div class="checkbox-group">
             <div class="checkbox-option">
-              <input id="right-to-work-confirm" name="right_to_work_confirm" required type="checkbox" value="confirmed" />
+              <input id="right-to-work-confirm" name="right_to_work_confirm" type="checkbox" value="confirmed" />
               <label for="right-to-work-confirm">
                 I confirm that I have the legal right to work in the UK and will provide original documentation for verification.
               </label>
             </div>
           </div>
 
-          <div class="info-box">
+          <div class="info-box" id="office-use-only">
             <p><strong>For Office Use Only: Document Verification</strong></p>
-
-            <div class="form-grid" style="margin-top: 15px;">
+            <div class="form-grid" style="margin-top: 10px;">
               <div class="form-group">
                 <label for="rtw_doc_type">Document Type Seen</label>
                 <select id="rtw_doc_type" name="rtw_doc_type">
@@ -431,7 +522,7 @@
 
           <div class="radio-group">
             <div class="radio-option">
-              <input id="statement-a" name="hmrc_statement" required type="radio" value="A" />
+              <input id="statement-a" name="hmrc_statement" type="radio" value="A" />
               <label for="statement-a">
                 <strong>Statement A:</strong>
                 This is my first job since last 6 April and I have not been receiving taxable Jobseeker's Allowance,
@@ -475,9 +566,9 @@
             </div>
           </div>
 
-          <p style="margin-top: 15px;">If you answered 'Yes', which of the following student loan plans apply to you?</p>
+          <p style="margin-top: 10px;">If you answered 'Yes', which of the following student loan plans apply to you?</p>
 
-          <div class="checkbox-group">
+          <div class="checkbox-group" id="loan-plans">
             <div class="checkbox-option">
               <input id="plan1" name="loan_plan[]" type="checkbox" value="plan1" />
               <label for="plan1"><strong>Plan 1:</strong> Your course was in England or Wales and started before 1 Sept 2012, OR your course was in Scotland or Northern Ireland.</label>
@@ -503,25 +594,25 @@
         <!-- Section 5 -->
         <section class="form-section">
           <h3>Section 5: Bank Details (For Salary Payment)</h3>
-          <div class="form-grid">
+          <div class="form-grid" id="bank-details">
             <div class="form-group grid-col-1">
               <label for="bank-name">Bank / Building Society Name</label>
-              <input id="bank-name" name="bank_name" required type="text" />
+              <input id="bank-name" name="bank_name" type="text" />
             </div>
 
             <div class="form-group grid-col-1">
               <label for="account-holder">Name of Account Holder</label>
-              <input id="account-holder" name="account_holder" required type="text" />
+              <input id="account-holder" name="account_holder" type="text" />
             </div>
 
             <div class="form-group">
               <label for="sort-code">Sort Code</label>
-              <input id="sort-code" name="sort_code" pattern="\d{2}-\d{2}-\d{2}" placeholder="e.g., 12-34-56" required type="text" />
+              <input id="sort-code" name="sort_code" placeholder="e.g., 12-34-56" type="text" />
             </div>
 
             <div class="form-group">
               <label for="account-number">Account Number</label>
-              <input id="account-number" name="account_number" pattern="\d{8}" placeholder="e.g., 12345678" required type="text" />
+              <input id="account-number" name="account_number" placeholder="e.g., 12345678" type="text" />
             </div>
           </div>
         </section>
@@ -532,17 +623,17 @@
           <div class="form-grid">
             <div class="form-group">
               <label for="emergency-name">Full Name</label>
-              <input id="emergency-name" name="emergency_name" required type="text" />
+              <input id="emergency-name" name="emergency_name" type="text" />
             </div>
 
             <div class="form-group">
               <label for="emergency-relationship">Relationship to You</label>
-              <input id="emergency-relationship" name="emergency_relationship" required type="text" />
+              <input id="emergency-relationship" name="emergency_relationship" type="text" />
             </div>
 
             <div class="form-group grid-col-1">
               <label for="emergency-phone">Contact Telephone Number</label>
-              <input id="emergency-phone" name="emergency_phone" required type="tel" />
+              <input id="emergency-phone" name="emergency_phone" type="tel" />
             </div>
           </div>
         </section>
@@ -565,14 +656,14 @@
 
           <div class="checkbox-group">
             <div class="checkbox-option">
-              <input id="gdpr-consent" name="gdpr_consent" required type="checkbox" value="agreed" />
+              <input id="gdpr-consent" name="gdpr_consent" type="checkbox" value="agreed" />
               <label for="gdpr-consent">
                 I confirm that I have read and understood the above statement. I consent to AVVSJ Engineers Ltd. processing my personal data for the purposes of my employment.
               </label>
             </div>
           </div>
 
-          <h4 style="margin-top: 25px; margin-bottom: 10px; color: var(--brand-dark);">Employee Declaration</h4>
+          <h4 style="margin-top: 14px; margin-bottom: 8px; color: var(--brand-dark); font-size: 13px;">Employee Declaration</h4>
 
           <p>
             I declare that the information I have provided on this form is, to the best of my knowledge, true and complete.
@@ -582,12 +673,14 @@
           <div class="signature-section">
             <div class="form-group">
               <label for="signature">Signature (or type full name for digital submission)</label>
-              <input class="signature-line" id="signature" name="signature" style="background: transparent; border-top: none; border-left: none; border-right: none; border-radius: 0; padding-left: 0; padding-right: 0;" type="text" />
+              <input class="signature-line" id="signature" name="signature"
+                     style="background: transparent; border-top: none; border-left: none; border-right: none; border-radius: 0; padding-left: 0; padding-right: 0;"
+                     type="text" />
             </div>
 
             <div class="form-group">
               <label for="signature-date">Date</label>
-              <input id="signature-date" name="signature_date" required type="date" />
+              <input id="signature-date" name="signature_date" type="date" />
             </div>
           </div>
         </section>
@@ -602,32 +695,38 @@
   </div>
 
   <script>
+    // Ensure absolutely no HTML5 validation blocks printing:
+    (function disableAllValidation() {
+      const form = document.getElementById('starter-form');
+      if (form) form.noValidate = true;
+
+      const fields = document.querySelectorAll('input, select, textarea');
+      fields.forEach(el => {
+        el.removeAttribute('required');
+        el.removeAttribute('pattern');
+        el.removeAttribute('min');
+        el.removeAttribute('max');
+        el.removeAttribute('step');
+      });
+    })();
+
     // Reset button
     document.getElementById('resetBtn').addEventListener('click', () => {
       const form = document.getElementById('starter-form');
       form.reset();
-      // Keep default radio "No" checked after reset
       document.getElementById('loan-no').checked = true;
     });
 
-    // Submit & Print button (NO real form submit; we print via hidden iframe)
-    document.getElementById('submitBtn').addEventListener('click', () => {
-      const form = document.getElementById('starter-form');
-
-      // 1) Validate required + pattern fields
-      if (!form.reportValidity()) return;
-
-      // 2) Clone printable area
+    function buildPrintDocumentHTML() {
       const printableRoot = document.getElementById('print-root');
       const clone = printableRoot.cloneNode(true);
 
-      // 3) Convert all form controls to plain text (so PDF looks clean)
+      // Convert form controls to plain text (clean PDF)
       const controls = clone.querySelectorAll('input, select, textarea');
       controls.forEach(el => {
         const tag = el.tagName.toLowerCase();
         const type = (el.getAttribute('type') || '').toLowerCase();
 
-        // Checkboxes => ☑ / ☐
         if (type === 'checkbox') {
           const span = document.createElement('span');
           span.textContent = el.checked ? '☑' : '☐';
@@ -637,7 +736,6 @@
           return;
         }
 
-        // Radios => ◉ / ○
         if (type === 'radio') {
           const span = document.createElement('span');
           span.textContent = el.checked ? '◉' : '○';
@@ -647,29 +745,26 @@
           return;
         }
 
-        // Selects => selected option text
         if (tag === 'select') {
           const div = document.createElement('div');
           div.textContent = el.options[el.selectedIndex]?.text || '';
-          div.style.padding = '10px';
+          div.style.padding = '8px 9px';
           div.style.border = '1px solid var(--border-color)';
           div.style.borderRadius = '4px';
           div.style.background = '#fff';
-          div.style.fontSize = '14px';
+          div.style.fontSize = '13px';
           el.replaceWith(div);
           return;
         }
 
-        // Inputs/textareas => value
         const div = document.createElement('div');
         div.textContent = el.value || '';
-        div.style.padding = '10px';
+        div.style.padding = '8px 9px';
         div.style.border = '1px solid var(--border-color)';
         div.style.borderRadius = '4px';
         div.style.background = '#fff';
-        div.style.fontSize = '14px';
+        div.style.fontSize = '13px';
 
-        // Signature line styling
         if (el.id === 'signature') {
           div.style.border = 'none';
           div.style.borderBottom = '1px solid var(--text-dark)';
@@ -677,10 +772,9 @@
           div.style.paddingLeft = '0';
           div.style.paddingRight = '0';
           div.style.background = 'transparent';
-          div.style.minHeight = '30px';
+          div.style.minHeight = '26px';
         }
 
-        // Header date styling
         if (el.id === 'form-date') {
           div.style.border = 'none';
           div.style.borderBottom = '1px solid var(--text-dark)';
@@ -689,18 +783,120 @@
           div.style.background = 'transparent';
           div.style.display = 'inline-block';
           div.style.minWidth = '120px';
-          div.style.fontSize = '12px';
+          div.style.fontSize = '11px';
         }
 
         el.replaceWith(div);
       });
 
-      // 4) Collect styles so printed output matches
       const styles = Array.from(document.querySelectorAll('style, link[rel="stylesheet"]'))
         .map(node => node.outerHTML)
         .join('\n');
 
-      // 5) Create hidden iframe (avoids popup blockers)
+      return `
+        <!doctype html>
+        <html lang="en-GB">
+          <head>
+            <meta charset="utf-8" />
+            <meta name="viewport" content="width=device-width,initial-scale=1" />
+            <title>Employee Starter Form - Print</title>
+            ${styles}
+            <style>
+              .actions-bar, .hint { display: none !important; }
+            </style>
+          </head>
+          <body>
+            ${clone.outerHTML}
+
+            <script>
+              (function () {
+                function mmToPx(mm) {
+                  const probe = document.createElement('div');
+                  probe.style.height = mm + 'mm';
+                  probe.style.position = 'absolute';
+                  probe.style.visibility = 'hidden';
+                  probe.style.left = '-9999px';
+                  document.body.appendChild(probe);
+                  const px = probe.getBoundingClientRect().height;
+                  probe.remove();
+                  return px;
+                }
+
+                window.__autoPaginate = function __autoPaginate() {
+                  const pageHeightPx = mmToPx(297);
+                  const marginTopBottomPx = mmToPx(7) * 2;  // MUST match @page margin
+                  const printableHeight = pageHeightPx - marginTopBottomPx;
+
+                  const sections = Array.from(document.querySelectorAll('section.form-section'));
+                  if (!sections.length) return;
+
+                  sections.forEach(s => s.classList.remove('page-break-before'));
+
+                  const MAX_PASSES = 6;
+                  for (let pass = 0; pass < MAX_PASSES; pass++) {
+                    let changed = false;
+                    let pageStartY = 0;
+
+                    for (const el of sections) {
+                      const rect = el.getBoundingClientRect();
+                      const y = rect.top + window.scrollY;
+                      const h = rect.height;
+
+                      if (y + h - pageStartY > printableHeight) {
+                        if (!el.classList.contains('page-break-before')) {
+                          el.classList.add('page-break-before');
+                          changed = true;
+                        }
+                        pageStartY = y;
+                      }
+                    }
+
+                    if (!changed) break;
+                  }
+                };
+
+                window.__renderPageNumbers = function __renderPageNumbers() {
+                  document.querySelectorAll('.page-number').forEach(n => n.remove());
+
+                  const pageHeightPx = mmToPx(297);
+                  const marginTopBottomPx = mmToPx(7) * 2;  // MUST match @page margin
+                  const printableHeight = pageHeightPx - marginTopBottomPx;
+
+                  const docHeight = Math.max(
+                    document.documentElement.scrollHeight,
+                    document.body.scrollHeight
+                  );
+
+                  const totalPages = Math.max(1, Math.ceil(docHeight / printableHeight));
+
+                  const bottomOffset = mmToPx(5.2);
+                  const leftOffset = mmToPx(0);
+
+                  for (let i = 1; i <= totalPages; i++) {
+                    const marker = document.createElement('div');
+                    marker.className = 'page-number';
+                    marker.textContent = 'Page ' + i + ' of ' + totalPages;
+
+                    const top = (i - 1) * printableHeight + (printableHeight - bottomOffset);
+                    marker.style.top = top + 'px';
+                    marker.style.left = leftOffset + 'px';
+
+                    document.body.appendChild(marker);
+                  }
+                };
+
+                window.addEventListener('load', () => {
+                  try { window.__autoPaginate(); } catch(e) {}
+                  try { window.__renderPageNumbers(); } catch(e) {}
+                });
+              })();
+            <\/script>
+          </body>
+        </html>
+      `;
+    }
+
+    function printViaIframe(html) {
       const iframe = document.createElement('iframe');
       iframe.style.position = 'fixed';
       iframe.style.right = '0';
@@ -712,38 +908,32 @@
 
       const doc = iframe.contentWindow.document;
       doc.open();
-      doc.write(`
-        <!doctype html>
-        <html lang="en-GB">
-          <head>
-            <meta charset="utf-8" />
-            <meta name="viewport" content="width=device-width,initial-scale=1" />
-            <title>Employee Starter Form - Print</title>
-            ${styles}
-            <style>
-              /* Ensure no actions/hints in print iframe */
-              .actions-bar, .hint { display: none !important; }
-            </style>
-          </head>
-          <body>
-            <div class="page-container">
-              ${clone.innerHTML}
-            </div>
-          </body>
-        </html>
-      `);
+      doc.write(html);
       doc.close();
 
-      // 6) Print when iframe finishes loading
       iframe.onload = () => {
+        try {
+          if (typeof iframe.contentWindow.__autoPaginate === 'function') {
+            iframe.contentWindow.__autoPaginate();
+          }
+          if (typeof iframe.contentWindow.__renderPageNumbers === 'function') {
+            iframe.contentWindow.__renderPageNumbers();
+          }
+        } catch (e) {}
+
         iframe.contentWindow.focus();
         iframe.contentWindow.print();
 
-        // Cleanup after print dialog starts
         setTimeout(() => {
           if (iframe && iframe.parentNode) iframe.parentNode.removeChild(iframe);
         }, 1000);
       };
+    }
+
+    // Print button: NO validation
+    document.getElementById('submitBtn').addEventListener('click', () => {
+      const html = buildPrintDocumentHTML();
+      printViaIframe(html);
     });
   </script>
 </body>
